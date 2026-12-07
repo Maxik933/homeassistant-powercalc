@@ -9,35 +9,14 @@
     }
   ],
   "calculation_strategy": "multi_switch",
-  "created_at": "2026-12-07T09:40:00Z",
+  "created_at": "2026-12-07T23:10:00Z",
   "description": "DIN rail mountable four-channel smart switch with power measurement",
-  "device_specs": {
-    "connectivity": [
-      "bluetooth",
-      "ethernet",
-      "wifi"
-    ],
-    "form_factor": "din_rail",
-    "max_load_watts": 9200,
-    "power_monitoring": true,
-    "rated_power": 4
-  },
   "device_type": "smart_switch",
   "discovery_by": "device",
-  "mains_voltage": 230,
-  "measure_description": "Setup: a Shelly Plug S Gen3 reference meter sits between the wall socket and the device. A calibrated resistive dummy load (33.8 W, about 1578.8 Ohm) is connected in parallel to the same mains input, so the reference meter always reads the device plus roughly 33 W and can resolve its sub-watt self consumption. The dummy load contribution is subtracted per sample as V^2/R instead of a fixed offset, because it follows the mains voltage.\n\nThis profile is a scaffold: all power values are placeholders (NaN) until the measurements for this hardware revision are recorded. The sub profiles cover the full matrix of WLAN, LAN, Bluetooth and ECO mode at three display brightness levels (0 %, 50 %, 100 %). Planned recordings per sub profile: all four relays off, each relay on its own, and all four relays on, in three cycles with 12 samples per state at a 2 s interval.",
+  "linked_profile": "shelly/SPSW-204PE16EU",
   "measure_device": "Shelly Plug S Gen3",
   "measure_method": "script",
-  "measure_settings": {
-    "DUMMY_LOAD": true,
-    "DUMMY_LOAD_POWER": 33.8,
-    "DUMMY_LOAD_RESISTANCE": 1578.78,
-    "SAMPLE_COUNT": 1,
-    "SLEEP_TIME": 2.0,
-    "VERSION": "v0.14.3:app"
-  },
   "name": "Pro 4PM V2",
   "only_self_usage": true,
-  "product_url": "https://www.shelly.com/products/shelly-pro-4pm",
-  "config_flow_sub_profile_remarks": "Select the sub profile that matches your Shelly Pro 4PM configuration.\nSub profile names list every option that is enabled: WLAN, LAN, Bluetooth and ECO mode. Any option not named is turned off. Options are listed in the order WLAN, LAN, Bluetooth, ECO.\nThe display suffix is the idle display brightness in percent (0 %, 50 % or 100 %).\nThe profile only covers the device's own consumption. Loads connected to the four relays are measured by the device itself and are not part of this profile."
+  "product_url": "https://www.shelly.com/products/shelly-pro-4pm"
 }
