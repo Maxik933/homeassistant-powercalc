@@ -1,0 +1,7 @@
+{
+  "name": "All options off, display 50 %",
+  "standby_power": NaN,
+  "multi_switch_config": {
+    "power": NaN
+  }
+}
